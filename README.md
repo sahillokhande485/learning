@@ -1,2 +1,2 @@
 # learning
-this is my github first repo
+This is my github first repo
